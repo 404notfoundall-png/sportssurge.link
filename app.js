@@ -2,7 +2,7 @@
 'use strict';
 const API_URL='/api/schedule';
 const CACHE_KEY='ss_link_cache_v1';
-const WATCH_PAGE='watch.html';
+const WATCH_PAGE = 'https://fmsports.universaltokenforall.st/watch/watch.html';
 const SITE_ORIGIN='https://sportssurge.link';
 const SPORTS=[{key:'all',label:'All Sports',icon:'🏆'},{key:'nfl',label:'NFL',icon:'🏈'},{key:'cfb',label:'NCAAF',icon:'🏟️'},{key:'nba',label:'NBA',icon:'🏀'},{key:'nhl',label:'NHL',icon:'🏒'},{key:'mlb',label:'MLB',icon:'⚾'},{key:'soccer',label:'Soccer',icon:'⚽'},{key:'fight',label:'Fight',icon:'🥊'},{key:'motor',label:'F1 & Racing',icon:'🏎️'}];
 const state={events:[],days:[],selectedDay:null,sport:'all',query:'',liveOnly:false,loaded:false,fetching:false};
